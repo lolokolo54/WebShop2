@@ -1,0 +1,1 @@
+Lovre Bura verzija 1.0
