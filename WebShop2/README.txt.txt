@@ -1,1 +1,1 @@
-Lovre Bura verzija 1.0
+Lovre Bura verzija 1.1
